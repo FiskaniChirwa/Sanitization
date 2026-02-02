@@ -1,0 +1,6 @@
+@Sanitization.Api_HostAddress = http://localhost:5069
+
+GET {{Sanitization.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
